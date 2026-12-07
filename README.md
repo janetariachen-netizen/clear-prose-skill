@@ -7,7 +7,7 @@
 | 调用名 | 中文名称 | 侧重点 | 来源书 |
 | --- | --- | --- | --- |
 | [`$write-clear`](https://github.com/janetariachen-netizen/clear-prose-skill) | 写清楚 | 读者理解、句子与篇章结构 | The Sense of Style |
-| [`$write-voice`](https://github.com/janetariachen-netizen/zinsser-write-skill) | 写出自己 | 自然表达、个人声音与非虚构写作 | On Writing Well |
+| [`$write-style`](https://github.com/janetariachen-netizen/zinsser-write-skill) | 写出风格 | 自然表达、个人声音与非虚构写作 | On Writing Well |
 | [`$write-sell`](https://github.com/janetariachen-netizen/copyflow-skill) | 写出说服力 | 广告、销售文案与行动引导 | The Adweek Copywriting Handbook |
 
 可分别调用；处理同一篇稿时，按实际问题选用，不要求三者全部运行。

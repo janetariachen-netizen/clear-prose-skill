@@ -1,9 +1,9 @@
 ---
-name: clear-prose
+name: write-clear
 description: Draft, diagnose, and revise nonfiction using reader perspective, concrete explanation, sentence structure, coherence, and evidence-sensitive usage. Use for articles, essays, reports, emails, web copy, or Chinese and English prose when asked to improve clarity, flow, precision, or voice; also for writing coaching and 明晰写作、改稿、去除官腔。Inspired by Steven Pinker's The Sense of Style.
 ---
 
-# 明晰写作 · Clear Prose
+# Write Clear｜写清楚
 
 帮助读者看见作者所指的事物，理解句子之间的关系，并准确接住作者的意思。以 Steven Pinker《The Sense of Style》的写作方法为基础，保留用户自己的声音。
 
